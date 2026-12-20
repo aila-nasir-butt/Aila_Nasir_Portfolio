@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: $background;
+  color: $text;
+  overflow-x: hidden;
+}
+a { text-decoration: none; color: inherit; }

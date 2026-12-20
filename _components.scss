@@ -1,0 +1,22 @@
+@import "mixins";
+
+.project-card { @include card-hover(-8px); }
+.project-tags span { @include pill(#f4efff, #7550ca); }
+.skill-category-badges span { @include pill(#f4efff, #7550ca); }
+
+.education-card, .experience-card {
+  border: 1px solid #eeeaf5;
+  border-radius: 14px;
+  background: $white;
+  transition: $transition;
+  &:hover { box-shadow: $shadow; }
+}
+
+.contact-form {
+  .form-field { min-width: 0; }
+  .form-control {
+    width: 100%;
+    border-radius: 9px;
+    &:focus { border-color: $purple; box-shadow: 0 0 0 .2rem rgba($purple, .13); }
+  }
+}
